@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>shop-Malaoka</title>
+        <style>
+            body{
+                background:#fde9e9;
+                font-family:Arial;
+                text-align:center;
+            }
+            h1{color:#6b3a2a;}
+            shop{
+                display:flex;
+                flex-wrap:wrap;
+                justify-content:center;
+                gap:15px;
+            }
+            product{
+                background:white;
+                width:150px;
+                padding:15px;
+                border-radius:20px;
+            }
+            product img{
+                width:100%;
+                border-radius:15px;
+            }
+            price{
+                color:#ff6b9d;
+                font-weight:bold; 
+            }
+            button{
+                background:#ff8fae;
+                color:white;
+                border:none;
+                padding:10px;
+                border-radius:15px;
+                width:100%;
+            }
+            
+        </style>
+    </head>
+    <body>
+        <h1>Shop Malaoka</h1>
+        <p>Girls Clothing.Pink &Beige Collection</p>
+        <div class="shop">
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1554568218-0f1715e72254?w=600" alt="product 1">
+                <h2>white T-Shirt</h2><price>1500 EGP</price>
+               
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400" alt="product 2">
+                <h2>Pink Dress</h2><price>2000 EGP</price>
+                
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400" alt="product3">
+                <h2>Red Bag</h2><price>1800 EGP</price>
+                <button onclick="addToCart(3)">اضف الي العربة</button>
+            </div>
+            </div>
+            <br>
+            <a href="cart.html">اضف الي العربة</a>
+            <script>
+                function addToCart(name){
+                    alert(name+"تمت الإضافة إلى العربة");
+                }
+            </script>
+
+            
+    </body>
+</html>
